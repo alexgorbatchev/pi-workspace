@@ -50,8 +50,8 @@
     "foreground-child": "4.0.3",
     "oxfmt": "^0.76.0",
     "oxlint": "^1.91.0",
-    "ts-unused": "^3.8.0",
-    "typescript": "^7.0.2"
+    "ts-unused": "5.0.2",
+    "typescript": "7.1.0-beta"
   },
   "pi": {
     "extensions": [
