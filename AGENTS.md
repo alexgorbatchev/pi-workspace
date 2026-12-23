@@ -30,7 +30,7 @@ Pi extension for ordered out-of-tree workspace layers, including instructions, s
 
 - Update meaningful behavioral tests whenever executable behavior changes. Exercise the installed Pi loader and event runner with real owned filesystem fixtures.
 - `just test` enforces at least 90% line and function coverage of non-test source through `bunfig.toml`. Include unexecuted source with the coverage preload; exclude tests, generated fixtures, and scripts. Reproduce blocking baseline failures on the untouched base and repair the smallest prerequisite without weakening gates.
-- Consume the shared `@alexgorbatchev/pi-test-isolation` runner and preload from a pinned GitHub tag; never copy the implementation here.
+- Consume the shared `@alexgorbatchev/pi-test-isolation` runner and preload from GitHub, pinned to a full commit SHA; never copy the implementation here.
 - Keep Bun environment-file loading disabled. Direct `bun test` must fail outside a valid isolated environment.
 - Create test directories with the shared test fixture helper. Register ownership cleanup immediately through `onTestFinished`, including fixtures created in setup hooks. Tests must remove their own files after success, failure, and timeout; supervisor cleanup is additional protection.
 - Verify the full suite leaves an initially empty `TMPDIR` empty before supervisor cleanup. Keep child-process regressions for all three test outcomes.
