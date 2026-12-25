@@ -22,7 +22,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { workspaceExtension } from "../workspaceExtension.js";
 import { CONFIG_KEY } from "../workspaceResolver.js";
-import { createTestDirectory } from "./fixtures/index.js";
+import { createTestDirectory } from "./helpers.js";
 
 type ModelSelectionCase = [string, string[]];
 

@@ -14,7 +14,7 @@ import {
   scanDirectoryAssets,
   getWorkspaceResourcePaths,
 } from "../workspaceResolver.js";
-import { createTestDirectory } from "./fixtures/index.js";
+import { createTestDirectory } from "./helpers.js";
 
 function git(repository: string, ...args: string[]): string {
   return execFileSync("git", args, { cwd: repository, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();

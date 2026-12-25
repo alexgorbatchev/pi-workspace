@@ -4,7 +4,7 @@ import { once } from "node:events";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { createTestDirectory } from "../../src/__tests__/fixtures/index.js";
+import { createTestDirectory } from "../../src/__tests__/helpers.js";
 
 const runner = fileURLToPath(new URL("../runDemo.ts", import.meta.url));
 

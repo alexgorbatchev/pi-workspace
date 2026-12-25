@@ -1,4 +1,4 @@
-import { createTestDirectory } from "./fixtures/index.js";
+import { createTestDirectory } from "./helpers.js";
 import { DefaultResourceLoader, getAgentDir } from "@earendil-works/pi-coding-agent";
 import { onTestFinished, describe, expect, test } from "bun:test";
 import { join } from "node:path";

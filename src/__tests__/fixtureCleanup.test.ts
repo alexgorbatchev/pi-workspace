@@ -2,7 +2,7 @@ import { expect, test } from "bun:test";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { createTestDirectory } from "./fixtures/index.js";
+import { createTestDirectory } from "./helpers.js";
 
 test.each([
   ["success", "expect(true).toBe(true);", 0],
@@ -11,7 +11,7 @@ test.each([
 ])("removes owned fixtures after %s without supervisor cleanup", async (_name, body, expectedCode) => {
   const scenario = createTestDirectory();
   const marker = join(scenario, "created-directory.txt");
-  const fixtureModule = fileURLToPath(new URL("./fixtures/index.ts", import.meta.url));
+  const fixtureModule = fileURLToPath(new URL("./helpers.ts", import.meta.url));
   const guard = fileURLToPath(import.meta.resolve("@alexgorbatchev/pi-test-isolation/preload"));
   writeFileSync(join(scenario, "bunfig.toml"), `env = false\n[test]\npreload = [${JSON.stringify(guard)}]\n`);
   writeFileSync(

@@ -1,4 +1,4 @@
-import { createTestDirectory } from "./fixtures/index.js";
+import { createTestDirectory } from "./helpers.js";
 import { describe, expect, it, spyOn } from "bun:test";
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
