@@ -45,7 +45,7 @@
     "@earendil-works/pi-ai": "1.11.0",
     "@earendil-works/pi-coding-agent": "1.11.0",
     "@earendil-works/pi-tui": "1.11.0",
-    "@types/bun": "~1.4.5",
+    "@types/bun": "~1.5.0",
     "@types/node": "^26.6.12",
     "foreground-child": "4.0.3",
     "oxfmt": "^0.84.0",
