@@ -1,6 +1,6 @@
 ---
 created_on: 2026-11-05 12:10
-last_modified: 2026-11-05 12:27
+last_modified: 2026-12-26 18:29
 status: current
 ---
 
@@ -10,7 +10,7 @@ Pi extension for ordered out-of-tree workspace layers, including instructions, s
 
 ## Commands
 
-- `just setup`: install locked dependencies with Bun 1.4 or newer.
+- `just setup`: install locked dependencies with Bun 1.5 or newer.
 - `just run`: start Pi with the local extension and real user settings.
 - `just check`: read-only formatting, lint, types, unused code, and coverage checks.
 - `just test`: execute tests through the shared isolation supervisor.
